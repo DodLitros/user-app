@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import UserListApp from "./microfrontend/UserListApp";
 import UserDetail from "./microfrontend/UserDetail";
 import UserDetailSkeleton from "./components/UserDetailSkeleton";

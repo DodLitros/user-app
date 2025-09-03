@@ -1,12 +1,10 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 
 export default function Pagination({ total, perPage, current, onPageChange }) {
   const totalPages = Math.ceil(total / perPage);
 
-  // Estado local para controlar lo que escribe el usuario
   const [inputValue, setInputValue] = useState(current);
 
-  // Se sincroniza si cambia current desde afuera (ej: al cambiar perPage o buscar)
   useEffect(() => {
     setInputValue(current);
   }, [current]);
